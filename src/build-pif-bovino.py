@@ -48,7 +48,7 @@ def elenco(voci):
 OBIETTIVI = [
     "Valorizzare il bovino nato e allevato in Sardegna e rendere stabili i rapporti tra allevatori e Cooperativa",
     "Sviluppare una linea di carne bovina biologica certificata e tracciabile",
-    "Migliorare l&rsquo;efficienza delle aziende e la loro autosufficienza nei foraggi",
+    "Migliorare l'efficienza delle aziende e la loro autosufficienza nei foraggi",
     "Aumentare le vendite di carne nel punto vendita della cooperativa",
 ]
 INVESTIMENTI = ["macchine e attrezzature", "strutture zootecniche e depositi", "recinzioni",
@@ -72,10 +72,8 @@ MAIN = f"""<main id="contenuto">
 <!-- ====== 2. TESTO · una colonna: widget Titolo + Editor di testo ====== -->
 <section class="fascia">
   <div class="container pif-testo">
-    <h1>Bovino da carne nato e allevato in Sardegna</h1>
-
-    <h2>Il progetto</h2>
-    <p>La Cooperativa Produttori Arborea &egrave; capofila del Progetto Integrato di Filiera &laquo;Bovino da carne nato e allevato in Sardegna&raquo;. Il progetto &egrave; realizzato con il sostegno del Fondo europeo agricolo per lo sviluppo rurale (FEASR). Allevatori, cooperativa e strutture di trasformazione e vendita lavorano insieme per costruire una filiera integrata della carne bovina sarda, con particolare attenzione alla linea biologica. La filiera segue il vitello dalla nascita in allevamento all&rsquo;ingrasso, poi alla macellazione e infine alla vendita. Il progetto comprende anche attivit&agrave; di informazione e promozione della carne biologica sarda (sottomisura 3.2).</p>
+    <h2 style="margin-top:0">Il progetto</h2>
+    <p>La Cooperativa Produttori Arborea &egrave; capofila del Progetto Integrato di Filiera &laquo;Bovino da carne nato e allevato in Sardegna&raquo;. Il progetto &egrave; realizzato con il sostegno del Fondo europeo agricolo per lo sviluppo rurale (FEASR). Allevatori, cooperativa e strutture di trasformazione e vendita lavorano insieme per costruire una filiera integrata della carne bovina sarda, con particolare attenzione alla linea biologica. La filiera segue il vitello dalla nascita in allevamento all'ingrasso, poi alla macellazione e infine alla vendita. Il progetto comprende anche attivit&agrave; di informazione e promozione della carne biologica sarda (sottomisura 3.2).</p>
 
     <h2>Obiettivi</h2>
     {elenco(OBIETTIVI)}
@@ -83,13 +81,13 @@ MAIN = f"""<main id="contenuto">
     <h2>Sottomisura 4.1 &ndash; Investimenti nelle aziende agricole</h2>
     <p>Le aziende aderenti hanno completato i propri interventi di miglioramento aziendale:</p>
     {elenco(INVESTIMENTI)}
-    <p>Questi investimenti aumentano la capacit&agrave; produttiva, l&rsquo;efficienza e l&rsquo;autosufficienza alimentare degli allevamenti.</p>
+    <p>Questi investimenti aumentano la capacit&agrave; produttiva, l'efficienza e l'autosufficienza alimentare degli allevamenti.</p>
 
     <h2>Sottomisura 4.2 &ndash; Trasformazione e commercializzazione</h2>
     <p>Sono state completate le opere e le dotazioni per adeguare la macellazione, la lavorazione, la conservazione e la commercializzazione della carne bovina. Rientrano qui anche i sistemi che tengono separate e tracciabili le produzioni biologiche.</p>
 
-    <h2>La nuova stalla per l&rsquo;ingrasso biologico</h2>
-    <p>&Egrave; stata ultimata una nuova stalla dedicata alla linea biologica. Pu&ograve; ospitare 150 vitelli per ciclo, fino a 450 capi all&rsquo;anno a pieno regime. Il comparto biologico &egrave; gestito da ARBOBIO Societ&agrave; Agricola s.s., interamente controllata dalla Cooperativa Produttori Arborea. ARBOBIO tiene l&rsquo;allevamento biologico distinto da quello convenzionale e applica le procedure di certificazione e rintracciabilit&agrave;.</p>
+    <h2>La nuova stalla per l'ingrasso biologico</h2>
+    <p>&Egrave; stata ultimata una nuova stalla dedicata alla linea biologica. Pu&ograve; ospitare 150 vitelli per ciclo, fino a 450 capi all'anno a pieno regime. Il comparto biologico &egrave; gestito da ARBOBIO Societ&agrave; Agricola s.s., interamente controllata dalla Cooperativa Produttori Arborea. ARBOBIO tiene l'allevamento biologico distinto da quello convenzionale e applica le procedure di certificazione e rintracciabilit&agrave;.</p>
 
     <h2>Accordi di filiera</h2>
     <p>La Cooperativa e gli allevatori partecipanti hanno firmato contratti di fornitura della durata di sette anni, che garantiscono continuit&agrave; e stabilit&agrave; ai rapporti di filiera.</p>
