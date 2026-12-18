@@ -56,6 +56,9 @@ STILE = """
 .pif-accordi .pa-numeri__voce strong{ color:var(--pa-oro); font-size:clamp(3.4rem,7vw,5rem); }
 .pif-accordi .pa-numeri__voce span{ color:var(--pa-sabbia); font-family:"Fredoka",sans-serif; font-size:1.1rem; }
 .pif-accordi p{ max-width:60ch; margin:16px auto 0; color:var(--pa-sabbia); }
+.pif-passi{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+@media (max-width:900px){ .pif-passi{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:560px){ .pif-passi{ grid-template-columns:1fr; } }
 .pif-passi .pa-passo__numero{ background:var(--pa-campagna); }
 .pif-passi .pa-passo p{ font-size:1rem; color:var(--pa-ferro); }
 .pa-due__figura .pif-ill{ width:100%; height:auto; border-radius:0; box-shadow:none; aspect-ratio:auto; object-fit:contain; }
