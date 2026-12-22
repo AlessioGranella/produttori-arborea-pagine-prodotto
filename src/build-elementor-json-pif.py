@@ -1,6 +1,6 @@
 """Template Elementor (.json) della pagina progetto «Bovino da carne nato e allevato in Sardegna».
 
-Uscita: elementor/pif-bovino-sardegna.json
+Uscita: elementor/pif-bovino-sardegna_v2.json
 Replica del mockup pif-bovino-sardegna.html (build-pif-bovino.py): testi alla lettera,
 copertina senza stondature, niente briciole, niente illustrazioni, box senza ombra.
 Header e footer NON sono nel JSON: sul sito sono i template del tema.
@@ -284,11 +284,11 @@ quadro = sezione([
 
 modello = {
     "version": "0.4",
-    "title": "Progetti — Bovino da carne nato e allevato in Sardegna",
+    "title": "Progetti — Bovino da carne nato e allevato in Sardegna v2",
     "type": "page",
     "page_settings": {},
     "content": [copertina, progetto, obiettivi, sottomisure, stalla, accordi, risultati, quadro],
 }
-out = SITO / "elementor/pif-bovino-sardegna.json"
+out = SITO / "elementor/pif-bovino-sardegna_v2.json"
 out.write_text(json.dumps(modello, ensure_ascii=False, indent=1), encoding="utf-8")
 print("ok:", out.name, out.stat().st_size // 1024, "KB")

@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "2084eb8",
+   "id": "0c8f3c7",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -58,7 +58,7 @@
    },
    "elements": [
     {
-     "id": "bd05fc5",
+     "id": "9fe6894",
      "elType": "widget",
      "widgetType": "image",
      "settings": {
@@ -90,7 +90,7 @@
    ]
   },
   {
-   "id": "d3ca651",
+   "id": "331c283",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -143,7 +143,7 @@
    },
    "elements": [
     {
-     "id": "c1e9063",
+     "id": "7319678",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -180,7 +180,7 @@
      "elements": []
     },
     {
-     "id": "be277e9",
+     "id": "5c28e6d",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -219,7 +219,7 @@
      },
      "elements": [
       {
-       "id": "c67e7b0",
+       "id": "c99c799",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -259,7 +259,7 @@
    ]
   },
   {
-   "id": "61ecb12",
+   "id": "e7a58a4",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -309,7 +309,7 @@
    },
    "elements": [
     {
-     "id": "8e518f5",
+     "id": "19e76d6",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -354,7 +354,7 @@
      "elements": []
     },
     {
-     "id": "e643bce",
+     "id": "a048142",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -408,7 +408,7 @@
      },
      "elements": [
       {
-       "id": "6b607da",
+       "id": "f7a7796",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -433,7 +433,7 @@
        },
        "elements": [
         {
-         "id": "3c64c41",
+         "id": "baa20a7",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -487,7 +487,7 @@
          },
          "elements": [
           {
-           "id": "8d8c40a",
+           "id": "01e369d",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -514,7 +514,7 @@
          ]
         },
         {
-         "id": "fee2242",
+         "id": "3d61e75",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -552,7 +552,7 @@
        ]
       },
       {
-       "id": "af9da34",
+       "id": "ce313e0",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -577,7 +577,7 @@
        },
        "elements": [
         {
-         "id": "8fefb3c",
+         "id": "66c39a9",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -631,7 +631,7 @@
          },
          "elements": [
           {
-           "id": "babc353",
+           "id": "4c9db8b",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -658,7 +658,7 @@
          ]
         },
         {
-         "id": "b72d6d2",
+         "id": "517f183",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -696,7 +696,7 @@
        ]
       },
       {
-       "id": "9164002",
+       "id": "9ac23e0",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -721,7 +721,7 @@
        },
        "elements": [
         {
-         "id": "e2b1aa4",
+         "id": "d54f2cf",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -775,7 +775,7 @@
          },
          "elements": [
           {
-           "id": "4b80e7c",
+           "id": "2dc74d8",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -802,7 +802,7 @@
          ]
         },
         {
-         "id": "937dcb1",
+         "id": "37d0403",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -840,7 +840,7 @@
        ]
       },
       {
-       "id": "f8329ed",
+       "id": "2cc60a6",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -865,7 +865,7 @@
        },
        "elements": [
         {
-         "id": "c8bb962",
+         "id": "2b734ac",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -919,7 +919,7 @@
          },
          "elements": [
           {
-           "id": "56f6483",
+           "id": "7d915f0",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -946,7 +946,7 @@
          ]
         },
         {
-         "id": "b1416fd",
+         "id": "7b36934",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -988,7 +988,7 @@
    ]
   },
   {
-   "id": "887b740",
+   "id": "02230fe",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1041,7 +1041,7 @@
    },
    "elements": [
     {
-     "id": "a842e1b",
+     "id": "31db4e3",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1095,7 +1095,7 @@
      },
      "elements": [
       {
-       "id": "a21fbb9",
+       "id": "8212753",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1137,7 +1137,7 @@
        },
        "elements": [
         {
-         "id": "c5842fc",
+         "id": "91467c9",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1174,7 +1174,7 @@
          "elements": []
         },
         {
-         "id": "70760a0",
+         "id": "632f252",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1210,14 +1210,14 @@
          "elements": []
         },
         {
-         "id": "f68b63b",
+         "id": "39a69be",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
           "view": "traditional",
           "icon_list": [
            {
-            "_id": "0bdd8da",
+            "_id": "782abbe",
             "text": "macchine e attrezzature",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1228,7 +1228,7 @@
             }
            },
            {
-            "_id": "55811e1",
+            "_id": "cabd4e3",
             "text": "strutture zootecniche e depositi",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1239,7 +1239,7 @@
             }
            },
            {
-            "_id": "a66b2d2",
+            "_id": "bace425",
             "text": "recinzioni",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1250,7 +1250,7 @@
             }
            },
            {
-            "_id": "b055eee",
+            "_id": "445a07c",
             "text": "miglioramento dei pascoli",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1261,7 +1261,7 @@
             }
            },
            {
-            "_id": "a90724c",
+            "_id": "ef0d7b8",
             "text": "produzione e conservazione dei foraggi",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1272,7 +1272,7 @@
             }
            },
            {
-            "_id": "c681cf1",
+            "_id": "b5f7ea4",
             "text": "gestione delle risorse idriche",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1337,7 +1337,7 @@
          "elements": []
         },
         {
-         "id": "1f0be16",
+         "id": "550f71b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1375,7 +1375,7 @@
        ]
       },
       {
-       "id": "cdaa8c0",
+       "id": "9f0ecd2",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1417,7 +1417,7 @@
        },
        "elements": [
         {
-         "id": "6579516",
+         "id": "1bd175d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1454,7 +1454,7 @@
          "elements": []
         },
         {
-         "id": "f526beb",
+         "id": "b5a6890",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1496,7 +1496,7 @@
    ]
   },
   {
-   "id": "7269c1a",
+   "id": "361b252",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1546,7 +1546,7 @@
    },
    "elements": [
     {
-     "id": "bfbbb97",
+     "id": "fda0e58",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1585,7 +1585,7 @@
      },
      "elements": [
       {
-       "id": "5134a2e",
+       "id": "b4fb46a",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1622,7 +1622,7 @@
        "elements": []
       },
       {
-       "id": "54d257d",
+       "id": "d8be7e7",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1662,7 +1662,7 @@
    ]
   },
   {
-   "id": "2ea489e",
+   "id": "c7b39cd",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1715,7 +1715,7 @@
    },
    "elements": [
     {
-     "id": "5fb6eb8",
+     "id": "76d4496",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1750,7 +1750,7 @@
      "elements": []
     },
     {
-     "id": "1da6347",
+     "id": "378e7d9",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -1807,7 +1807,7 @@
    ]
   },
   {
-   "id": "c4ca8bd",
+   "id": "aeedbce",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1860,7 +1860,7 @@
    },
    "elements": [
     {
-     "id": "07af6b8",
+     "id": "a868886",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1899,7 +1899,7 @@
      },
      "elements": [
       {
-       "id": "b541cfa",
+       "id": "c5d3f02",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1936,7 +1936,7 @@
        "elements": []
       },
       {
-       "id": "ee9f3a5",
+       "id": "9939499",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1972,14 +1972,14 @@
        "elements": []
       },
       {
-       "id": "01c0085",
+       "id": "8f07921",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "view": "traditional",
         "icon_list": [
          {
-          "_id": "c7b8b54",
+          "_id": "fd74e8f",
           "text": "aumentare la quota di carne biologica sul totale prodotto dalla filiera",
           "selected_icon": {
            "value": "fas fa-check",
@@ -1990,7 +1990,7 @@
           }
          },
          {
-          "_id": "b1ea050",
+          "_id": "a805555",
           "text": "far crescere le vendite nel punto vendita della cooperativa",
           "selected_icon": {
            "value": "fas fa-check",
@@ -2001,7 +2001,7 @@
           }
          },
          {
-          "_id": "19d77fa",
+          "_id": "2277e16",
           "text": "dare alle aziende più foraggi prodotti in proprio, una gestione degli allevamenti più efficiente e conferimenti programmati",
           "selected_icon": {
            "value": "fas fa-check",
@@ -2066,112 +2066,6 @@
        "elements": []
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "ce0b037",
-   "elType": "container",
-   "isInner": false,
-   "settings": {
-    "content_width": "boxed",
-    "boxed_width": {
-     "unit": "px",
-     "size": 1140,
-     "sizes": []
-    },
-    "flex_direction": "column",
-    "flex_direction_tablet": "column",
-    "flex_direction_mobile": "column",
-    "flex_align_items": "stretch",
-    "flex_gap": {
-     "unit": "px",
-     "size": 16,
-     "column": "16",
-     "row": "16",
-     "isLinked": true
-    },
-    "padding": {
-     "unit": "px",
-     "top": "92",
-     "right": "24",
-     "bottom": "92",
-     "left": "24",
-     "isLinked": false
-    },
-    "padding_tablet": {
-     "unit": "px",
-     "top": "64",
-     "right": "32",
-     "bottom": "64",
-     "left": "32",
-     "isLinked": false
-    },
-    "padding_mobile": {
-     "unit": "px",
-     "top": "48",
-     "right": "16",
-     "bottom": "48",
-     "left": "16",
-     "isLinked": false
-    },
-    "background_background": "classic",
-    "background_color": "#FFFFFF"
-   },
-   "elements": [
-    {
-     "id": "e94a782",
-     "elType": "widget",
-     "widgetType": "heading",
-     "settings": {
-      "title": "Quadro economico di riferimento",
-      "header_size": "h2",
-      "typography_typography": "custom",
-      "typography_font_family": "Fredoka",
-      "typography_font_weight": "600",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 43,
-       "sizes": []
-      },
-      "typography_font_size_tablet": {
-       "unit": "px",
-       "size": 36,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 29,
-       "sizes": []
-      },
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.2,
-       "sizes": []
-      },
-      "title_color": "#004928",
-      "__globals__": {
-       "title_color": "globals/colors?id=primary"
-      },
-      "_margin": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "12",
-       "left": "0",
-       "isLinked": false
-      }
-     },
-     "elements": []
-    },
-    {
-     "id": "d4d32ff",
-     "elType": "widget",
-     "widgetType": "html",
-     "settings": {
-      "html": "<style>\n.pif-qe{ width:100%; overflow-x:auto; }\n.pif-qe table{ width:100%; border-collapse:collapse; font-family:\"Roboto Flex\",sans-serif; font-size:16px; line-height:1.45; color:#535A60; }\n.pif-qe th,.pif-qe td{ padding:14px 16px; text-align:left; vertical-align:top; border-bottom:1px solid #E6DED5; }\n.pif-qe th{ font-family:\"Fredoka\",sans-serif; font-weight:600; font-size:16px; color:#004928; border-bottom:2px solid #004928; }\n.pif-qe th:first-child,.pif-qe td:first-child{ padding-left:0; }\n.pif-qe th:last-child,.pif-qe td:last-child{ padding-right:0; }\n.pif-qe .num{ text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }\n.pif-qe tfoot td{ font-weight:700; color:#004928; border-top:2px solid #004928; border-bottom:0; }\n@media (max-width:600px){\n  .pif-qe thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }\n  .pif-qe table,.pif-qe tbody,.pif-qe tfoot,.pif-qe tr,.pif-qe td{ display:block; width:100%; }\n  .pif-qe tr{ padding:14px 0; border-bottom:1px solid #E6DED5; }\n  .pif-qe tbody tr:first-child{ border-top:2px solid #004928; }\n  .pif-qe tfoot tr{ border-top:2px solid #004928; border-bottom:0; }\n  .pif-qe td,.pif-qe tfoot td{ padding:2px 0; border:0; }\n  .pif-qe td:first-child{ margin-bottom:6px; color:#004928; font-weight:600; }\n  .pif-qe td.num{ display:flex; justify-content:space-between; gap:16px; text-align:right; }\n  .pif-qe td.num::before{ content:attr(data-label); text-align:left; }\n}\n</style>\n<div class=\"pif-qe\">\n  <table>\n    <thead>\n      <tr><th scope=\"col\">Sottomisura</th><th scope=\"col\" class=\"num\">Importo (€)</th><th scope=\"col\" class=\"num\">Contributo (€)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>4.1 – Investimenti nelle aziende agricole</td><td class=\"num\" data-label=\"Importo (€)\">2.739.380,09</td><td class=\"num\" data-label=\"Contributo (€)\">2.024.904,07</td></tr>\n      <tr><td>4.2 – Trasformazione e commercializzazione</td><td class=\"num\" data-label=\"Importo (€)\">1.106.614,89</td><td class=\"num\" data-label=\"Contributo (€)\">662.309,86</td></tr>\n      <tr><td>3.2 – Informazione e promozione</td><td class=\"num\" data-label=\"Importo (€)\">42.000,00</td><td class=\"num\" data-label=\"Contributo (€)\">29.400,00</td></tr>\n    </tbody>\n    <tfoot>\n      <tr><td>Totale di riferimento delle tre sottomisure</td><td class=\"num\" data-label=\"Importo (€)\">3.887.994,98</td><td class=\"num\" data-label=\"Contributo (€)\">2.716.613,93</td></tr>\n    </tfoot>\n  </table>\n</div>"
-     },
-     "elements": []
     }
    ]
   }

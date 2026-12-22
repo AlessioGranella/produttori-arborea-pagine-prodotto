@@ -1,0 +1,2179 @@
+{
+ "version": "0.4",
+ "title": "Progetti — Bovino da carne nato e allevato in Sardegna v2",
+ "type": "page",
+ "page_settings": {},
+ "content": [
+  {
+   "id": "d67e6e7",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "0",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "32",
+     "right": "32",
+     "bottom": "0",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "24",
+     "right": "16",
+     "bottom": "0",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFF7F1",
+    "__globals__": {
+     "background_color": "globals/colors?id=f929e7e"
+    }
+   },
+   "elements": [
+    {
+     "id": "2572370",
+     "elType": "widget",
+     "widgetType": "image",
+     "settings": {
+      "image": {
+       "url": "https://alessiogranella.github.io/produttori-arborea-pagine-prodotto/assets/img/pif-bovino-copertina.jpg",
+       "id": "",
+       "size": "",
+       "alt": "Bovini al pascolo in Sardegna. In alto i loghi FEASR, Repubblica Italiana, Regione Autonoma della Sardegna e PSR Sardegna 2014-2020",
+       "source": "library"
+      },
+      "image_size": "full",
+      "width": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "align": "center",
+      "image_border_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "8ced69b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "76",
+     "right": "24",
+     "bottom": "88",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "56",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFF7F1",
+    "__globals__": {
+     "background_color": "globals/colors?id=f929e7e"
+    }
+   },
+   "elements": [
+    {
+     "id": "26919fa",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Il progetto",
+      "header_size": "h2",
+      "typography_typography": "custom",
+      "typography_font_family": "Fredoka",
+      "typography_font_weight": "600",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 43,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 36,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 29,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "title_color": "#004928",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "51a903a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "px",
+       "size": 680,
+       "sizes": []
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 16,
+       "column": "16",
+       "row": "16",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "f05cc21",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>La Cooperativa Produttori Arborea è capofila del Progetto Integrato di Filiera «Bovino da carne nato e allevato in Sardegna». Il progetto è realizzato con il sostegno del Fondo europeo agricolo per lo sviluppo rurale (FEASR). Allevatori, cooperativa e strutture di trasformazione e vendita lavorano insieme per costruire una filiera integrata della carne bovina sarda, con particolare attenzione alla linea biologica. La filiera segue il vitello dalla nascita in allevamento all'ingrasso, poi alla macellazione e infine alla vendita. Il progetto comprende anche attività di informazione e promozione della carne biologica sarda (sottomisura 3.2).</p>",
+        "typography_typography": "custom",
+        "typography_font_family": "Roboto Flex",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "text_color": "#535A60",
+        "__globals__": {
+         "text_color": "globals/colors?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b83e089",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "0ddd7aa",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Obiettivi",
+      "header_size": "h2",
+      "typography_typography": "custom",
+      "typography_font_family": "Fredoka",
+      "typography_font_weight": "600",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 43,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 36,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 29,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "title_color": "#004928",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary"
+      },
+      "_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "12",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "4bbb065",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "unit": "px",
+       "column": "28",
+       "row": "28",
+       "isLinked": true
+      },
+      "grid_auto_flow": "row",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "1ffa7eb",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "flex-start",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "67c1da2",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "min_height": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_justify_content": "center",
+          "flex_align_items": "center",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_flex_shrink": 0,
+          "background_background": "classic",
+          "background_color": "#004928",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "border_color": "#004928",
+          "border_radius": {
+           "unit": "%",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "__globals__": {
+           "background_color": "globals/colors?id=primary",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [
+          {
+           "id": "00cb503",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "1",
+            "header_size": "span",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Fredoka",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "21d45cf",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Valorizzare il bovino nato e allevato in Sardegna e rendere stabili i rapporti tra allevatori e Cooperativa</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "98000be",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "flex-start",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "fc31747",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "min_height": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_justify_content": "center",
+          "flex_align_items": "center",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_flex_shrink": 0,
+          "background_background": "classic",
+          "background_color": "#004928",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "border_color": "#004928",
+          "border_radius": {
+           "unit": "%",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "__globals__": {
+           "background_color": "globals/colors?id=primary",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [
+          {
+           "id": "098226b",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "2",
+            "header_size": "span",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Fredoka",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "ddea8cf",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Sviluppare una linea di carne bovina biologica certificata e tracciabile</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "495c649",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "flex-start",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "49480c1",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "min_height": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_justify_content": "center",
+          "flex_align_items": "center",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_flex_shrink": 0,
+          "background_background": "classic",
+          "background_color": "#004928",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "border_color": "#004928",
+          "border_radius": {
+           "unit": "%",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "__globals__": {
+           "background_color": "globals/colors?id=primary",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [
+          {
+           "id": "dad67e2",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "3",
+            "header_size": "span",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Fredoka",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "d808d0c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Migliorare l'efficienza delle aziende e la loro autosufficienza nei foraggi</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "82441b4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "flex-start",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "781ee20",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "width": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "min_height": {
+           "unit": "px",
+           "size": 44,
+           "sizes": []
+          },
+          "flex_direction": "column",
+          "flex_justify_content": "center",
+          "flex_align_items": "center",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_flex_shrink": 0,
+          "background_background": "classic",
+          "background_color": "#004928",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "border_color": "#004928",
+          "border_radius": {
+           "unit": "%",
+           "top": "50",
+           "right": "50",
+           "bottom": "50",
+           "left": "50",
+           "isLinked": true
+          },
+          "__globals__": {
+           "background_color": "globals/colors?id=primary",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [
+          {
+           "id": "11f4984",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "4",
+            "header_size": "span",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Fredoka",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "87ecf4e",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Aumentare le vendite di carne nel punto vendita della cooperativa</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f31d203",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFF7F1",
+    "__globals__": {
+     "background_color": "globals/colors?id=f929e7e"
+    }
+   },
+   "elements": [
+    {
+     "id": "b7fc146",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "unit": "px",
+       "column": "28",
+       "row": "28",
+       "isLinked": true
+      },
+      "grid_auto_flow": "row",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "13d6e03",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "30",
+         "left": "32",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "26",
+         "right": "22",
+         "bottom": "24",
+         "left": "22",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "ac10f9b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sottomisura 4.1 – Investimenti nelle aziende agricole",
+          "header_size": "h3",
+          "typography_typography": "custom",
+          "typography_font_family": "Fredoka",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 21,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "title_color": "#004928",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "04b6175",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Le aziende aderenti hanno completato i propri interventi di miglioramento aziendale:</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "8bb5ce8",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "settings": {
+          "view": "traditional",
+          "icon_list": [
+           {
+            "_id": "890e3df",
+            "text": "macchine e attrezzature",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           },
+           {
+            "_id": "e8a6256",
+            "text": "strutture zootecniche e depositi",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           },
+           {
+            "_id": "f59d231",
+            "text": "recinzioni",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           },
+           {
+            "_id": "0df4b69",
+            "text": "miglioramento dei pascoli",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           },
+           {
+            "_id": "68893c8",
+            "text": "produzione e conservazione dei foraggi",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           },
+           {
+            "_id": "29d2165",
+            "text": "gestione delle risorse idriche",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": ""
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_color": "#95C11F",
+          "icon_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_self_align": "left",
+          "icon_self_vertical_align": "flex-start",
+          "icon_vertical_offset": {
+           "unit": "px",
+           "size": 5,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_family": "Roboto Flex",
+          "icon_typography_font_weight": "400",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "a7d4aba",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Questi investimenti aumentano la capacità produttiva, l'efficienza e l'autosufficienza alimentare degli allevamenti.</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "7ffdc69",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "30",
+         "left": "32",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "26",
+         "right": "22",
+         "bottom": "24",
+         "left": "22",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "1fab20c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sottomisura 4.2 – Trasformazione e commercializzazione",
+          "header_size": "h3",
+          "typography_typography": "custom",
+          "typography_font_family": "Fredoka",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 21,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "title_color": "#004928",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "99949a7",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Sono state completate le opere e le dotazioni per adeguare la macellazione, la lavorazione, la conservazione e la commercializzazione della carne bovina. Rientrano qui anche i sistemi che tengono separate e tracciabili le produzioni biologiche.</p>",
+          "typography_typography": "custom",
+          "typography_font_family": "Roboto Flex",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "text_color": "#535A60",
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1f86887",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "70993d9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "px",
+       "size": 680,
+       "sizes": []
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 16,
+       "column": "16",
+       "row": "16",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "ed80e53",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "La nuova stalla per l'ingrasso biologico",
+        "header_size": "h2",
+        "typography_typography": "custom",
+        "typography_font_family": "Fredoka",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 43,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 29,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "title_color": "#004928",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "21ebaca",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>È stata ultimata una nuova stalla dedicata alla linea biologica. Può ospitare 150 vitelli per ciclo, fino a 450 capi all'anno a pieno regime. Il comparto biologico è gestito da ARBOBIO Società Agricola s.s., interamente controllata dalla Cooperativa Produttori Arborea. ARBOBIO tiene l'allevamento biologico distinto da quello convenzionale e applica le procedure di certificazione e rintracciabilità.</p>",
+        "typography_typography": "custom",
+        "typography_font_family": "Roboto Flex",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "text_color": "#535A60",
+        "__globals__": {
+         "text_color": "globals/colors?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2c035a5",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "center",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#004928",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    }
+   },
+   "elements": [
+    {
+     "id": "cba2610",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Accordi di filiera",
+      "header_size": "h2",
+      "typography_typography": "custom",
+      "typography_font_family": "Fredoka",
+      "typography_font_weight": "600",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 43,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 36,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 29,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "title_color": "#FFFFFF",
+      "align": "center"
+     },
+     "elements": []
+    },
+    {
+     "id": "345ee5d",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>La Cooperativa e gli allevatori partecipanti hanno firmato contratti di fornitura della durata di sette anni, che garantiscono continuità e stabilità ai rapporti di filiera.</p>",
+      "typography_typography": "custom",
+      "typography_font_family": "Roboto Flex",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 17,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "text_color": "#FFF7F1",
+      "align": "center",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "px",
+       "size": 600,
+       "sizes": []
+      },
+      "_element_width_tablet": "initial",
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "_element_width_mobile": "initial",
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "__globals__": {
+       "text_color": "globals/colors?id=f929e7e"
+      }
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "402b46b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFF7F1",
+    "__globals__": {
+     "background_color": "globals/colors?id=f929e7e"
+    }
+   },
+   "elements": [
+    {
+     "id": "120d9b1",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "width": {
+       "unit": "px",
+       "size": 680,
+       "sizes": []
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 16,
+       "column": "16",
+       "row": "16",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "63fa66d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Risultati attesi",
+        "header_size": "h2",
+        "typography_typography": "custom",
+        "typography_font_family": "Fredoka",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 43,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 29,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "title_color": "#004928",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "e8bdffe",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>A pieno regime, il progetto punta a:</p>",
+        "typography_typography": "custom",
+        "typography_font_family": "Roboto Flex",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "text_color": "#535A60",
+        "__globals__": {
+         "text_color": "globals/colors?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "21e0784",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "traditional",
+        "icon_list": [
+         {
+          "_id": "704a066",
+          "text": "aumentare la quota di carne biologica sul totale prodotto dalla filiera",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         },
+         {
+          "_id": "752d497",
+          "text": "far crescere le vendite nel punto vendita della cooperativa",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         },
+         {
+          "_id": "c7a841f",
+          "text": "dare alle aziende più foraggi prodotti in proprio, una gestione degli allevamenti più efficiente e conferimenti programmati",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": ""
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 10,
+         "sizes": []
+        },
+        "icon_color": "#95C11F",
+        "icon_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_self_align": "left",
+        "icon_self_vertical_align": "flex-start",
+        "icon_vertical_offset": {
+         "unit": "px",
+         "size": 5,
+         "sizes": []
+        },
+        "text_indent": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "text_color": "#535A60",
+        "__globals__": {
+         "text_color": "globals/colors?id=text"
+        },
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Roboto Flex",
+        "icon_typography_font_weight": "400",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "icon_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "59354c3",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1140,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_direction_tablet": "column",
+    "flex_direction_mobile": "column",
+    "flex_align_items": "stretch",
+    "flex_gap": {
+     "unit": "px",
+     "size": 16,
+     "column": "16",
+     "row": "16",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "92",
+     "right": "24",
+     "bottom": "92",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "4288c89",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Quadro economico di riferimento",
+      "header_size": "h2",
+      "typography_typography": "custom",
+      "typography_font_family": "Fredoka",
+      "typography_font_weight": "600",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 43,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 36,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 29,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "title_color": "#004928",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary"
+      },
+      "_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "12",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "4a84c65",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<style>\n.pif-qe{ width:100%; overflow-x:auto; }\n.pif-qe table{ width:100%; border-collapse:collapse; font-family:\"Roboto Flex\",sans-serif; font-size:16px; line-height:1.45; color:#535A60; }\n.pif-qe th,.pif-qe td{ padding:14px 16px; text-align:left; vertical-align:top; border-bottom:1px solid #E6DED5; }\n.pif-qe th{ font-family:\"Fredoka\",sans-serif; font-weight:600; font-size:16px; color:#004928; border-bottom:2px solid #004928; }\n.pif-qe th:first-child,.pif-qe td:first-child{ padding-left:0; }\n.pif-qe th:last-child,.pif-qe td:last-child{ padding-right:0; }\n.pif-qe .num{ text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }\n.pif-qe tfoot td{ font-weight:700; color:#004928; border-top:2px solid #004928; border-bottom:0; }\n@media (max-width:600px){\n  .pif-qe thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }\n  .pif-qe table,.pif-qe tbody,.pif-qe tfoot,.pif-qe tr,.pif-qe td{ display:block; width:100%; }\n  .pif-qe tr{ padding:14px 0; border-bottom:1px solid #E6DED5; }\n  .pif-qe tbody tr:first-child{ border-top:2px solid #004928; }\n  .pif-qe tfoot tr{ border-top:2px solid #004928; border-bottom:0; }\n  .pif-qe td,.pif-qe tfoot td{ padding:2px 0; border:0; }\n  .pif-qe td:first-child{ margin-bottom:6px; color:#004928; font-weight:600; }\n  .pif-qe td.num{ display:flex; justify-content:space-between; gap:16px; text-align:right; }\n  .pif-qe td.num::before{ content:attr(data-label); text-align:left; }\n}\n</style>\n<div class=\"pif-qe\">\n  <table>\n    <thead>\n      <tr><th scope=\"col\">Sottomisura</th><th scope=\"col\" class=\"num\">Importo (€)</th><th scope=\"col\" class=\"num\">Contributo (€)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>4.1 – Investimenti nelle aziende agricole</td><td class=\"num\" data-label=\"Importo (€)\">2.739.380,09</td><td class=\"num\" data-label=\"Contributo (€)\">2.024.904,07</td></tr>\n      <tr><td>4.2 – Trasformazione e commercializzazione</td><td class=\"num\" data-label=\"Importo (€)\">1.106.614,89</td><td class=\"num\" data-label=\"Contributo (€)\">662.309,86</td></tr>\n      <tr><td>3.2 – Informazione e promozione</td><td class=\"num\" data-label=\"Importo (€)\">42.000,00</td><td class=\"num\" data-label=\"Contributo (€)\">29.400,00</td></tr>\n    </tbody>\n    <tfoot>\n      <tr><td>Totale di riferimento delle tre sottomisure</td><td class=\"num\" data-label=\"Importo (€)\">3.887.994,98</td><td class=\"num\" data-label=\"Contributo (€)\">2.716.613,93</td></tr>\n    </tfoot>\n  </table>\n</div>"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ]
+}
