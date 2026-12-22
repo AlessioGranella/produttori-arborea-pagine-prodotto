@@ -103,3 +103,36 @@ MAIN = f"""<main id="contenuto">
 out = SITO / "70-anni.html"
 out.write_text(testa + MAIN + coda, encoding="utf-8")
 print("ok:", out.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 2: hero con l'illustrazione grande, a tutta larghezza del contenitore,
+# e sotto titolo + testi su una colonna. Il resto della pagina è identico.
+# ---------------------------------------------------------------------------
+STILE_V2 = """
+<style>
+/* v2: hero a una colonna, illustrazione grande sopra il titolo */
+.anni-intro--grande .anni-copertina{ margin:0 0 clamp(32px,5vw,56px); }
+.anni-intro--grande .anni-copertina img{ display:block; width:100%; height:auto; }
+</style>
+"""
+inizio = MAIN.index("<!-- ====== 1. INTRO")
+fine = MAIN.index("<!-- ====== 2. SETTANT")
+paragrafi = MAIN[MAIN.index("<h1>", inizio):MAIN.index("    </div>\n    <figure", inizio)].rstrip()
+HERO_V2 = f"""<!-- ====== 1. INTRO · Immagine grande (illustrazione campi) + Titolo (H1) + Editor di testo ====== -->
+<section class="pa-hero anni-intro anni-intro--grande">
+  <div class="container">
+    <figure class="anni-copertina">
+      <img src="assets/ill/70-campi-campagna-grande.png" width="1800" height="1008" alt="">
+    </figure>
+    <div class="testo-largo">
+      {paragrafi}
+    </div>
+  </div>
+</section>
+
+"""
+out2 = SITO / "70-anni_v2.html"
+out2.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V2 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out2.name)
