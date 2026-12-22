@@ -18,6 +18,9 @@
 /* Solo per questa pagina. In Elementor ogni regola è un'impostazione del widget. */
 .anni-intro h1{ font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.1; margin-bottom:24px; }
 .anni-intro p + p{ margin-top:16px; }
+/* illustrazione al tratto in una sola tinta (campagna), PNG già tinto: in Elementor è un widget Immagine */
+.anni-intro .pa-due__figura{ margin:0; }
+.anni-intro .pa-due__figura img{ width:100%; height:auto; border-radius:0; box-shadow:none; aspect-ratio:auto; object-fit:contain; }
 .anni-sezione h2{ margin-bottom:16px; }
 .anni-sezione .testo-largo + .testo-largo{ margin-top:16px; }
 .anni-video{ position:relative; aspect-ratio:16/9; background:var(--pa-notte); }
@@ -98,15 +101,18 @@
 
 <main id="contenuto">
 
-<!-- ====== 1. INTRO · Titolo (H1) + Editor di testo ====== -->
+<!-- ====== 1. INTRO · contenitore 2 colonne: Titolo (H1) + Editor di testo | Immagine (illustrazione stalle) ====== -->
 <section class="pa-hero anni-intro">
-  <div class="container">
-    <div class="testo-largo">
+  <div class="container pa-due">
+    <div>
       <h1>1955&ndash;2025. Un percorso di crescita</h1>
       <p>Dalla sua fondazione nel 1955, la Produttori Arborea ha attraversato settant&rsquo;anni di cambiamenti e sviluppo, accompagnando l&rsquo;evoluzione delle aziende agricole associate e del comparto agro-zootecnico in Sardegna.</p>
       <p>Un percorso caratterizzato dalla capacit&agrave; di rispondere alle trasformazioni del settore, consolidare la propria organizzazione e ampliare le attivit&agrave;, mantenendo al centro il rapporto con i soci e il sostegno alle imprese del territorio.</p>
       <p>Nel 2025, in occasione del settantesimo anniversario dalla fondazione, la Cooperativa ha celebrato questo importante traguardo ripercorrendo le principali tappe della propria storia e dando spazio alle esperienze di chi ha contribuito alla sua crescita.</p>
     </div>
+    <figure class="pa-due__figura">
+      <img src="assets/ill/70-stalle-campagna.png" width="1400" height="934" alt="">
+    </figure>
   </div>
 </section>
 
