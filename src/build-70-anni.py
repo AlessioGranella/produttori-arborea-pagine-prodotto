@@ -62,7 +62,7 @@ griglia = "\n      ".join(
 
 MAIN = f"""<main id="contenuto">
 
-<!-- ====== 1. INTRO · contenitore 2 colonne: Titolo (H1) + Editor di testo | Immagine (illustrazione stalle) ====== -->
+<!-- ====== 1. INTRO · contenitore 2 colonne: Titolo (H1) + Editor di testo | Immagine (illustrazione campi) ====== -->
 <section class="pa-hero anni-intro">
   <div class="container pa-due">
     <div>
@@ -72,7 +72,7 @@ MAIN = f"""<main id="contenuto">
       <p>Nel 2025, in occasione del settantesimo anniversario dalla fondazione, la Cooperativa ha celebrato questo importante traguardo ripercorrendo le principali tappe della propria storia e dando spazio alle esperienze di chi ha contribuito alla sua crescita.</p>
     </div>
     <figure class="pa-due__figura">
-      <img src="assets/ill/70-stalle-campagna.png" width="1400" height="934" alt="">
+      <img src="assets/ill/70-campi-campagna.png" width="1400" height="784" alt="">
     </figure>
   </div>
 </section>
