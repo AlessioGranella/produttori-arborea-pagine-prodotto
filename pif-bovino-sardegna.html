@@ -190,6 +190,49 @@
   </div>
 </section>
 
+<!-- ====== 8. QUADRO ECONOMICO · titolo + widget HTML (elementor/widget-quadro-economico-pif.html) ====== -->
+<section class="fascia fascia--bianca">
+  <div class="container">
+    <h2 class="pif-titoletto">Quadro economico di riferimento</h2>
+    <style>
+.pif-qe{ width:100%; overflow-x:auto; }
+.pif-qe table{ width:100%; border-collapse:collapse; font-family:"Roboto Flex",sans-serif; font-size:16px; line-height:1.45; color:#535A60; }
+.pif-qe th,.pif-qe td{ padding:14px 16px; text-align:left; vertical-align:top; border-bottom:1px solid #E6DED5; }
+.pif-qe th{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:16px; color:#004928; border-bottom:2px solid #004928; }
+.pif-qe th:first-child,.pif-qe td:first-child{ padding-left:0; }
+.pif-qe th:last-child,.pif-qe td:last-child{ padding-right:0; }
+.pif-qe .num{ text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.pif-qe tfoot td{ font-weight:700; color:#004928; border-top:2px solid #004928; border-bottom:0; }
+@media (max-width:600px){
+  .pif-qe thead{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  .pif-qe table,.pif-qe tbody,.pif-qe tfoot,.pif-qe tr,.pif-qe td{ display:block; width:100%; }
+  .pif-qe tr{ padding:14px 0; border-bottom:1px solid #E6DED5; }
+  .pif-qe tbody tr:first-child{ border-top:2px solid #004928; }
+  .pif-qe tfoot tr{ border-top:2px solid #004928; border-bottom:0; }
+  .pif-qe td,.pif-qe tfoot td{ padding:2px 0; border:0; }
+  .pif-qe td:first-child{ margin-bottom:6px; color:#004928; font-weight:600; }
+  .pif-qe td.num{ display:flex; justify-content:space-between; gap:16px; text-align:right; }
+  .pif-qe td.num::before{ content:attr(data-label); text-align:left; }
+}
+</style>
+<div class="pif-qe">
+  <table>
+    <thead>
+      <tr><th scope="col">Sottomisura</th><th scope="col" class="num">Importo (€)</th><th scope="col" class="num">Contributo (€)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>4.1 – Investimenti nelle aziende agricole</td><td class="num" data-label="Importo (€)">2.739.380,09</td><td class="num" data-label="Contributo (€)">2.024.904,07</td></tr>
+      <tr><td>4.2 – Trasformazione e commercializzazione</td><td class="num" data-label="Importo (€)">1.106.614,89</td><td class="num" data-label="Contributo (€)">662.309,86</td></tr>
+      <tr><td>3.2 – Informazione e promozione</td><td class="num" data-label="Importo (€)">42.000,00</td><td class="num" data-label="Contributo (€)">29.400,00</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td>Totale di riferimento delle tre sottomisure</td><td class="num" data-label="Importo (€)">3.887.994,98</td><td class="num" data-label="Contributo (€)">2.716.613,93</td></tr>
+    </tfoot>
+  </table>
+</div>
+  </div>
+</section>
+
 </main>
 
 <!-- ==================================================================

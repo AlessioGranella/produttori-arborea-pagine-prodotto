@@ -18,6 +18,7 @@ import secrets
 from pathlib import Path
 
 SITO = Path(__file__).resolve().parent.parent
+QUADRO = (SITO / "elementor/widget-quadro-economico-pif.html").read_text(encoding="utf-8").strip()
 BASE = "https://alessiogranella.github.io/produttori-arborea-pagine-prodotto/assets/"
 
 CAMPAGNA, FERRO, SABBIA, FOGLIA = "#004928", "#535A60", "#FFF7F1", "#95C11F"
@@ -275,12 +276,18 @@ risultati = sezione([
     ]),
 ])
 
+# ---------------------------------------------------------------- 8. QUADRO ECONOMICO
+quadro = sezione([
+    titolo("Quadro economico di riferimento", margine=12),
+    widget("html", {"html": QUADRO}),
+], sfondo="bianco")
+
 modello = {
     "version": "0.4",
     "title": "Progetti — Bovino da carne nato e allevato in Sardegna",
     "type": "page",
     "page_settings": {},
-    "content": [copertina, progetto, obiettivi, sottomisure, stalla, accordi, risultati],
+    "content": [copertina, progetto, obiettivi, sottomisure, stalla, accordi, risultati, quadro],
 }
 out = SITO / "elementor/pif-bovino-sardegna.json"
 out.write_text(json.dumps(modello, ensure_ascii=False, indent=1), encoding="utf-8")

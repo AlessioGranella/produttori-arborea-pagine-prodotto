@@ -13,6 +13,8 @@ import re
 from pathlib import Path
 
 SITO = Path(__file__).resolve().parent.parent
+# tabella del quadro economico: lo stesso pezzo va nel widget HTML di Elementor
+QUADRO = (SITO / "elementor/widget-quadro-economico-pif.html").read_text(encoding="utf-8").strip()
 rp = (SITO / "rossopregio-punti-vendita.html").read_text(encoding="utf-8")
 testa = rp[: rp.index("<main")]
 coda_footer = rp[rp.index('<div class="pa-footer__legale">'):]
@@ -161,6 +163,14 @@ MAIN = f"""<main id="contenuto">
       <p>A pieno regime, il progetto punta a:</p>
       {elenco(RISULTATI)}
     </div>
+  </div>
+</section>
+
+<!-- ====== 8. QUADRO ECONOMICO · titolo + widget HTML (elementor/widget-quadro-economico-pif.html) ====== -->
+<section class="fascia fascia--bianca">
+  <div class="container">
+    <h2 class="pif-titoletto">Quadro economico di riferimento</h2>
+    {QUADRO}
   </div>
 </section>
 
