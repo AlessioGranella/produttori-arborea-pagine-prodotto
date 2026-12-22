@@ -1,0 +1,99 @@
+"""Mockup della pagina «1955–2025. Un percorso di crescita» (70 anni della Cooperativa).
+
+Uscita: 70-anni.html (cartella sito/)
+Header e footer: gli stessi della pagina PIF bovino (template già in linea sul sito).
+Testi: alla lettera dal copy del cliente (22/12/2026).
+Video: canale YouTube @produttoriarborea.
+  - video celebrativo  «Produttori Arborea - 70 anni di Cooperazione»  YdkVcJPN2us
+  - video 1-4          «70 anni di storia, persone e futuro», in ordine di
+                       pubblicazione (13/11/2025, 16:14 → 16:17)
+
+Uso:  python3 src/build-70-anni.py   (dalla cartella sito/)
+"""
+import re
+from pathlib import Path
+
+SITO = Path(__file__).resolve().parent.parent
+pif = (SITO / "pif-bovino-sardegna.html").read_text(encoding="utf-8")
+testa = pif[: pif.index("<main")]
+coda = pif[pif.index("</main>") + len("</main>"):]
+
+testa = re.sub(r"<title>.*?</title>",
+               "<title>1955&ndash;2025. Un percorso di crescita &mdash; Produttori Arborea</title>", testa)
+testa = re.sub(r'<meta name="description" content="[^"]*">',
+               '<meta name="description" content="Settant\'anni di Produttori Arborea: il video celebrativo '
+               'e le testimonianze di soci e dipendenti.">', testa)
+# lo stile della pagina PIF non serve: al suo posto quello di questa pagina
+testa = re.sub(r"\n<style>.*?</style>\n", "\n", testa, flags=re.S)
+
+STILE = """
+<style>
+/* Solo per questa pagina. In Elementor ogni regola è un'impostazione del widget. */
+.anni-intro h1{ font-size:clamp(2rem,3.6vw,2.9rem); line-height:1.1; margin-bottom:24px; }
+.anni-intro p + p{ margin-top:16px; }
+.anni-sezione h2{ margin-bottom:16px; }
+.anni-sezione .testo-largo + .testo-largo{ margin-top:16px; }
+.anni-video{ position:relative; aspect-ratio:16/9; background:var(--pa-notte); }
+.anni-video iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.anni-video--grande{ margin-top:clamp(28px,4vw,44px); }
+.anni-griglia{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(18px,2.4vw,28px);
+  margin-top:clamp(28px,4vw,44px); }
+@media (max-width:767px){ .anni-griglia{ grid-template-columns:1fr; } }
+</style>
+"""
+testa = testa.replace("</head>", STILE + "</head>")
+
+
+def video(vid, titolo, classe=""):
+    return (f'<div class="anni-video{classe}"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" '
+            f'title="{titolo}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" '
+            'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+            'allowfullscreen></iframe></div>')
+
+
+CELEBRATIVO = ("YdkVcJPN2us", "Produttori Arborea - 70 anni di Cooperazione")
+TESTIMONIANZE = ["_xMD_U0J7mY", "MRU1xfri058", "OIBdIw10eUw", "5VrpC0VtmJc"]
+
+griglia = "\n      ".join(
+    video(v, f"70 anni di storia, persone e futuro ({i})") for i, v in enumerate(TESTIMONIANZE, 1))
+
+MAIN = f"""<main id="contenuto">
+
+<!-- ====== 1. INTRO · Titolo (H1) + Editor di testo ====== -->
+<section class="pa-hero anni-intro">
+  <div class="container">
+    <div class="testo-largo">
+      <h1>1955&ndash;2025. Un percorso di crescita</h1>
+      <p>Dalla sua fondazione nel 1955, la Produttori Arborea ha attraversato settant&rsquo;anni di cambiamenti e sviluppo, accompagnando l&rsquo;evoluzione delle aziende agricole associate e del comparto agro-zootecnico in Sardegna.</p>
+      <p>Un percorso caratterizzato dalla capacit&agrave; di rispondere alle trasformazioni del settore, consolidare la propria organizzazione e ampliare le attivit&agrave;, mantenendo al centro il rapporto con i soci e il sostegno alle imprese del territorio.</p>
+      <p>Nel 2025, in occasione del settantesimo anniversario dalla fondazione, la Cooperativa ha celebrato questo importante traguardo ripercorrendo le principali tappe della propria storia e dando spazio alle esperienze di chi ha contribuito alla sua crescita.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 2. SETTANT'ANNI DI STORIA · Titolo + Editor di testo + widget Video (YouTube) ====== -->
+<section class="fascia fascia--bianca anni-sezione">
+  <div class="container">
+    <h2>Settant&rsquo;anni di storia</h2>
+    <p class="testo-largo">Un video dedicato ai settant&rsquo;anni di Produttori Arborea ripercorre le origini della Cooperativa, le tappe pi&ugrave; significative del suo sviluppo e il percorso che l&rsquo;ha portata a essere la realt&agrave; di oggi.</p>
+    {video(*CELEBRATIVO, classe=" anni-video--grande")}
+  </div>
+</section>
+
+<!-- ====== 3. LE TESTIMONIANZE · Titolo + Editor di testo + 4 widget Video in griglia 2×2 (1 colonna su mobile) ====== -->
+<section class="fascia anni-sezione">
+  <div class="container">
+    <h2>Le testimonianze</h2>
+    <p class="testo-largo">La storia della Cooperativa &egrave; anche il risultato dell&rsquo;attivit&agrave; e dell&rsquo;esperienza delle persone che ne fanno parte.</p>
+    <p class="testo-largo">In occasione del settantesimo anniversario, abbiamo raccolto le testimonianze di soci e dipendenti, per raccontare attraverso le loro voci il percorso di Produttori Arborea, il lavoro quotidiano e i cambiamenti che hanno accompagnato la sua evoluzione.</p>
+    <div class="anni-griglia">
+      {griglia}
+    </div>
+  </div>
+</section>
+
+</main>"""
+
+out = SITO / "70-anni.html"
+out.write_text(testa + MAIN + coda, encoding="utf-8")
+print("ok:", out.name)
