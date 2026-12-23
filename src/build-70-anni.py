@@ -252,3 +252,25 @@ out8 = SITO / "70-anni_v8.html"
 out8.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + "</head>") + MAIN[:inizio] + HERO_V7 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out8.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 9: come la v8, con la foto Totem rifilata in basso: via prato e siepe,
+# il taglio arriva al cordolo sotto la pietra (4608×3072 → 4608×2327, circa 2:1).
+# Colonna dei testi più larga: da 52rem a 60rem (circa 960 px), hero e sezioni video.
+# ---------------------------------------------------------------------------
+STILE_V9 = """
+<style>
+/* v9: colonna dei testi più larga */
+.anni-intro--centrata .testo-largo,
+.anni-sezione .testo-largo{ max-width:60rem; }
+</style>
+"""
+HERO_V9 = (HERO_V7.replace("70-totem-1000.webp", "70-totem-rifilata-1000.webp")
+                  .replace("70-totem-2000.webp", "70-totem-rifilata-2000.webp")
+                  .replace("70-totem.jpg", "70-totem-rifilata.jpg")
+                  .replace('width="2000" height="1333"', 'width="2000" height="1010"'))
+out9 = SITO / "70-anni_v9.html"
+out9.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + STILE_V9 + "</head>") + MAIN[:inizio] + HERO_V9 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out9.name)
