@@ -156,3 +156,17 @@ out3 = SITO / "70-anni_v3.html"
 out3.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V3 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out3.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 4: come la v3, con la foto rifilata (-240 px di cielo in alto,
+# -300 px di erba in basso sull'originale 1746×1536 → 1746×996).
+# ---------------------------------------------------------------------------
+HERO_V4 = (HERO_V3.replace("70-pietra-1000.webp", "70-pietra-rifilata-1000.webp")
+                  .replace("70-pietra-1746.webp", "70-pietra-rifilata-1746.webp")
+                  .replace("70-pietra.jpg", "70-pietra-rifilata.jpg")
+                  .replace('width="1746" height="1536"', 'width="1746" height="996"'))
+out4 = SITO / "70-anni_v4.html"
+out4.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V4 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out4.name)
