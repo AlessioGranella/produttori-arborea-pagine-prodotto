@@ -189,3 +189,21 @@ out5 = SITO / "70-anni_v5.html"
 out5.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + "</head>") + MAIN[:inizio] + HERO_V5 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out5.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 6: come la v5 (testo centrato), con la foto «Totem Ritocco»
+# (Immagini/Totem Ritocco.jpg, 4608×3072, non rifilata) al posto della pietra.
+# Web: WebP 2000 e 1000 px (q80) + JPEG progressivo 2000 px, senza EXIF.
+# ---------------------------------------------------------------------------
+HERO_V6 = (HERO_V5.replace("70-pietra-rifilata-1000.webp 1000w", "70-totem-1000.webp 1000w")
+                  .replace("70-pietra-rifilata-1746.webp 1746w", "70-totem-2000.webp 2000w")
+                  .replace("70-pietra-rifilata.jpg", "70-totem.jpg")
+                  .replace('width="1746" height="996"', 'width="2000" height="1333"'))
+HERO_V6 = re.sub(r'alt="[^"]*"', 'alt="Il totem e la pietra con il marchio Produttori Arborea davanti allo stabilimento della Cooperativa"',
+                 HERO_V6)
+HERO_V6 = HERO_V6.replace("(foto della pietra)", "(foto Totem)")
+out6 = SITO / "70-anni_v6.html"
+out6.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + "</head>") + MAIN[:inizio] + HERO_V6 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out6.name)
