@@ -170,3 +170,22 @@ out4 = SITO / "70-anni_v4.html"
 out4.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V4 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out4.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 5: come la v4, con titolo e testi sotto la foto centrati
+# (blocco al centro del contenitore, testo allineato al centro).
+# In Elementor: Allineamento «centro» su Titolo ed Editor di testo, larghezza massima del contenitore.
+# ---------------------------------------------------------------------------
+STILE_V5 = """
+<style>
+/* v5: testo della hero centrato */
+.anni-intro--centrata .testo-largo{ margin-inline:auto; text-align:center; }
+</style>
+"""
+HERO_V5 = HERO_V4.replace('class="pa-hero anni-intro anni-intro--grande"',
+                          'class="pa-hero anni-intro anni-intro--grande anni-intro--centrata"')
+out5 = SITO / "70-anni_v5.html"
+out5.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + "</head>") + MAIN[:inizio] + HERO_V5 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out5.name)
