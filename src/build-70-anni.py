@@ -207,3 +207,29 @@ out6 = SITO / "70-anni_v6.html"
 out6.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + "</head>") + MAIN[:inizio] + HERO_V6 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out6.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 7: come la v6, con il titolo su una riga: l'H1 esce dalla colonna
+# stretta dei paragrafi e usa tutta la larghezza del contenitore (centrato).
+# Su schermi stretti va a capo da solo. Anche la colonna dei paragrafi è più larga (52rem).
+# ---------------------------------------------------------------------------
+STILE_V7 = """
+<style>
+/* v7: titolo della hero su una riga, a tutta larghezza */
+.anni-intro--centrata h1{ text-align:center; }
+@media (min-width:1024px){ .anni-intro--centrata h1{ white-space:nowrap; } }
+/* colonna dei paragrafi allargata: circa la larghezza del titolo */
+.anni-intro--centrata .testo-largo{ max-width:52rem; }
+/* idem nelle sezioni dei video: titolo e testo centrati, colonna larga; i video restano a tutta larghezza */
+.anni-sezione h2{ text-align:center; }
+@media (min-width:1024px){ .anni-sezione h2{ white-space:nowrap; } }
+.anni-sezione .testo-largo{ max-width:52rem; margin-inline:auto; text-align:center; }
+</style>
+"""
+h1 = re.search(r"\s*<h1>.*?</h1>", HERO_V6).group(0)
+HERO_V7 = HERO_V6.replace(h1, "").replace('    <div class="testo-largo">', "    " + h1.strip() + '\n    <div class="testo-largo">', 1)
+out7 = SITO / "70-anni_v7.html"
+out7.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + "</head>") + MAIN[:inizio] + HERO_V7 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out7.name)
