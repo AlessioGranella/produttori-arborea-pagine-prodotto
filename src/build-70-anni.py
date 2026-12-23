@@ -136,3 +136,23 @@ out2 = SITO / "70-anni_v2.html"
 out2.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V2 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out2.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 3: come la v2, ma in apertura la foto della pietra (Immagini/Pietra
+# Produttori Arborea_edit.jpg) al posto dell'illustrazione. Ottimizzata per il web:
+# WebP 1746 e 1000 px (q80) + JPEG progressivo di riserva, senza EXIF.
+# In Elementor: widget Immagine con il JPEG o il WebP 1746 caricato in Media.
+# ---------------------------------------------------------------------------
+FOTO = ('<picture>\n'
+        '        <source type="image/webp" srcset="assets/img/70-pietra-1000.webp 1000w, assets/img/70-pietra-1746.webp 1746w" '
+        'sizes="(max-width:1140px) 100vw, 1092px">\n'
+        '        <img src="assets/img/70-pietra.jpg" width="1746" height="1536" '
+        'alt="La pietra con il marchio Produttori Arborea e la scritta «dal 1955» all\'ingresso della Cooperativa">\n'
+        '      </picture>')
+HERO_V3 = re.sub(r'<img src="assets/ill/70-campi-campagna-grande.png"[^>]*>', FOTO, HERO_V2).replace(
+    "Immagine grande (illustrazione campi)", "Immagine grande (foto della pietra)")
+out3 = SITO / "70-anni_v3.html"
+out3.write_text(testa.replace("</head>", STILE_V2 + "</head>") + MAIN[:inizio] + HERO_V3 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out3.name)
