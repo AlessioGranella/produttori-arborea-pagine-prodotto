@@ -233,3 +233,22 @@ out7 = SITO / "70-anni_v7.html"
 out7.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + "</head>") + MAIN[:inizio] + HERO_V7 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out7.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 8: come la v7, con tutti i paragrafi giustificati e l'ultima riga
+# al centro («giustificato centrale»), sillabazione italiana per evitare buchi.
+# In Elementor: Editor di testo → Allineamento «giustificato» + CSS personalizzato
+# selector p { text-align-last:center; hyphens:auto; }
+# ---------------------------------------------------------------------------
+STILE_V8 = """
+<style>
+/* v8: giustificato con ultima riga centrata */
+.anni-intro--centrata .testo-largo p,
+.anni-sezione .testo-largo{ text-align:justify; text-align-last:center; hyphens:auto; -webkit-hyphens:auto; }
+</style>
+"""
+out8 = SITO / "70-anni_v8.html"
+out8.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + "</head>") + MAIN[:inizio] + HERO_V7 + MAIN[fine:] + coda,
+                encoding="utf-8")
+print("ok:", out8.name)
