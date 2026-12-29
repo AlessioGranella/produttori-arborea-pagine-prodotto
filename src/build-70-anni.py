@@ -274,3 +274,69 @@ out9 = SITO / "70-anni_v9.html"
 out9.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + STILE_V9 + "</head>") + MAIN[:inizio] + HERO_V9 + MAIN[fine:] + coda,
                 encoding="utf-8")
 print("ok:", out9.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 10: come la v9, con i testi rivisti dal cliente (29/12/2026), alla lettera.
+# Hero: tre paragrafi nuovi. Sezione video: «La storia della Cooperativa».
+# Testimonianze: «La Cooperativa attraverso le persone»; sotto ogni video la didascalia
+# con i nomi (testo secondario ferro, come le righe <small> del kit) e il paragrafo che la segue.
+# In Elementor: per ogni video un widget Video + un Editor di testo (didascalia + paragrafo).
+# ---------------------------------------------------------------------------
+STILE_V10 = """
+<style>
+/* v10: didascalie sotto i video delle testimonianze */
+.anni-griglia{ align-items:start; }
+.anni-voce{ margin:0; }
+.anni-voce figcaption{ margin-top:16px; }
+.anni-voce .anni-nomi{ color:var(--pa-ferro); font-size:.86rem; line-height:1.45; margin:0 0 10px; }
+.anni-voce p{ margin:0; }
+</style>
+"""
+INTRO_V10 = """      <p>Fondata nel 1955 per offrire supporto alle aziende agricole del territorio, la Produttori Arborea ha accompagnato nel tempo l&rsquo;evoluzione dell&rsquo;agricoltura e dell&rsquo;allevamento in Sardegna.</p>
+      <p>Nel corso di settant&rsquo;anni di attivit&agrave;, ha ampliato i propri ambiti di intervento, sviluppato nuovi servizi e rafforzato il proprio ruolo nel comparto agro-zootecnico, mantenendo al centro il rapporto con i soci e la valorizzazione delle produzioni.</p>
+      <p>Il 2025 ha rappresentato un&rsquo;occasione per ripercorrere le tappe pi&ugrave; significative di questa storia e riconoscere il contributo delle persone che hanno partecipato alla crescita della Cooperativa.</p>"""
+vecchi = re.search(r"      <p>Dalla sua fondazione.*?</p>\n      <p>.*?</p>\n      <p>.*?</p>", HERO_V9, flags=re.S).group(0)
+HERO_V10 = HERO_V9.replace(vecchi, INTRO_V10)
+
+VOCI = [
+    ("Giuseppe e Brigitte Lasi (Azienda Agricola F.lli Lasi), Damiano De Vecchi (Responsabile Produzione stabilimento Primoverde) e Federica Petucco (Azienda Agricola Petucco Sandro e Marco).",
+     "Attraverso i loro ricordi e le esperienze personali, raccontano il rapporto con la Cooperativa, il significato che ha avuto e continua ad avere nel loro percorso."),
+    ("Renato Beltrame (Azienda Agricola Beltrame Antonio e Renato), Sandra Panetto (Responsabile Crediti), Francesca Pilloni (Responsabile fiscale e Ufficio Soci), Alice Zambon (Referente ID animale), Giorgio e Flora Torresan (Azienda Agricola Torresan Mauro e Giorgio) e Antonello Fettamelli (Referente ricevimento e picking stabilimento Primoverde).",
+     "I loro racconti ripercorrono i ricordi legati alla Cooperativa e restituiscono il valore di un&rsquo;esperienza condivisa, vissuta attraverso ruoli e percorsi diversi."),
+    ("Renzo Capraro (Azienda Agricola F.lli Capraro), Daniele Arfeli (Referente PLC e impianto Pellet), Daniele De Vecchi (Referente impianto di stoccaggio primari), Gianni Beltrame (Referente A.V.B.), Vittorio Signor (Azienda Agricola Signor Vittorio e Manuele) e Federica Delussu (impiegata amministrativa Punto Vendita Meridoro Sologo).",
+     "Attraverso ricordi e testimonianze personali, raccontano cosa significa far parte della Cooperativa e come il rapporto con essa si &egrave; sviluppato nel corso degli anni."),
+    ("Gianni Sardo (Azienda Agricola Sardo Lorenzo e Giovanni), Paola Uras (Impiegata Amministrativa), Paolo Carta (Operatore Centro lavorazioni carni Rossopregio, oggi Responsabile Commerciale Rossopregio), Davide Garau (Operatore Centro Allevamento Rossopregio, oggi Responsabile Approvvigionamenti Rossopregio), Andrea Poli e Maria ed Elia Poli (Azienda Agricola Poli Andrea).",
+     "Le loro testimonianze raccontano i ricordi legati alla Cooperativa, il valore dell&rsquo;appartenenza e il significato di averne condiviso il percorso."),
+]
+voci = "\n      ".join(
+    f'<figure class="anni-voce">\n        {video(v, f"70 anni di storia, persone e futuro ({i})")}\n'
+    f'        <figcaption>\n          <p class="anni-nomi">{nomi}</p>\n          <p>{testo}</p>\n        </figcaption>\n      </figure>'
+    for i, (v, (nomi, testo)) in enumerate(zip(TESTIMONIANZE, VOCI), 1))
+
+SEZIONI_V10 = f"""<!-- ====== 2. LA STORIA DELLA COOPERATIVA · Titolo + Editor di testo + widget Video (YouTube) ====== -->
+<section class="fascia fascia--bianca anni-sezione">
+  <div class="container">
+    <h2>La storia della Cooperativa</h2>
+    <p class="testo-largo">Un video dedicato ai settant&rsquo;anni di Produttori Arborea ripercorre le principali tappe della storia della Cooperativa e i cambiamenti che ne hanno accompagnato lo sviluppo nel corso degli anni.</p>
+    {video(*CELEBRATIVO, classe=" anni-video--grande")}
+  </div>
+</section>
+
+<!-- ====== 3. LA COOPERATIVA ATTRAVERSO LE PERSONE · Titolo + Editor di testo + 4 × (Video + didascalia) in griglia 2×2 (1 colonna su mobile) ====== -->
+<section class="fascia anni-sezione">
+  <div class="container">
+    <h2>La Cooperativa attraverso le persone</h2>
+    <p class="testo-largo">La storia della Cooperativa &egrave; legata anche alle esperienze di chi, nel corso degli anni, ha contribuito alla sua attivit&agrave; e al suo sviluppo.</p>
+    <p class="testo-largo">Attraverso le testimonianze di soci e dipendenti, emergono esperienze e punti di vista sul lavoro quotidiano, sull&rsquo;evoluzione della Cooperativa e sui cambiamenti che ne hanno accompagnato la storia.</p>
+    <div class="anni-griglia">
+      {voci}
+    </div>
+  </div>
+</section>
+
+</main>"""
+out10 = SITO / "70-anni_v10.html"
+out10.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + STILE_V9 + STILE_V10 + "</head>")
+                 + MAIN[:inizio] + HERO_V10 + SEZIONI_V10 + coda, encoding="utf-8")
+print("ok:", out10.name)
