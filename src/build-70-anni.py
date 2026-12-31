@@ -340,3 +340,15 @@ out10 = SITO / "70-anni_v10.html"
 out10.write_text(testa.replace("</head>", STILE_V2 + STILE_V5 + STILE_V7 + STILE_V8 + STILE_V9 + STILE_V10 + "</head>")
                  + MAIN[:inizio] + HERO_V10 + SEZIONI_V10 + coda, encoding="utf-8")
 print("ok:", out10.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 11: come la v10, con il ruolo di Davide Garau corretto dal cliente (31/12/2026).
+# ---------------------------------------------------------------------------
+GARAU_V10 = "Davide Garau (Operatore Centro Allevamento Rossopregio, oggi Responsabile Approvvigionamenti Rossopregio)"
+GARAU_V11 = "Davide Garau (Responsabile approvvigionamento bestiame Centro Allevamento Rossopregio)"
+pagina10 = out10.read_text(encoding="utf-8")
+assert pagina10.count(GARAU_V10) == 1
+out11 = SITO / "70-anni_v11.html"
+out11.write_text(pagina10.replace(GARAU_V10, GARAU_V11), encoding="utf-8")
+print("ok:", out11.name)
