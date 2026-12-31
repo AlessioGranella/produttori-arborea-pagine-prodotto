@@ -352,3 +352,17 @@ assert pagina10.count(GARAU_V10) == 1
 out11 = SITO / "70-anni_v11.html"
 out11.write_text(pagina10.replace(GARAU_V10, GARAU_V11), encoding="utf-8")
 print("ok:", out11.name)
+
+
+# ---------------------------------------------------------------------------
+# Versione 12: come la v11, ma Davide Garau mantiene il ruolo di prima
+# («Operatore Centro Allevamento Rossopregio, oggi …») con il ruolo nuovo dopo «oggi»
+# (vocale del cliente, 31/12/2026).
+# ---------------------------------------------------------------------------
+GARAU_V12 = ("Davide Garau (Operatore Centro Allevamento Rossopregio, oggi "
+             "Responsabile approvvigionamento bestiame Centro Allevamento Rossopregio)")
+pagina11 = out11.read_text(encoding="utf-8")
+assert pagina11.count(GARAU_V11) == 1
+out12 = SITO / "70-anni_v12.html"
+out12.write_text(pagina11.replace(GARAU_V11, GARAU_V12), encoding="utf-8")
+print("ok:", out12.name)
